@@ -1,0 +1,22 @@
+{
+  "name": "Zoya - AI Voice Companion",
+  "short_name": "Zoya",
+  "description": "Your ultimate full-screen AI voice companion and mobile supervisor.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#8b5cf6",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/8132/8132644.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/8132/8132644.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
